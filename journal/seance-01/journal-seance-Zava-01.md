@@ -5,10 +5,10 @@
 | **Numéro ETU** | 003777 |
 | **Nom et prénoms** | ANJARANANTENAINA Kantonjoary Zava Fifaliana |
 | **Date** | 26/12/2026 |
-| **Durée réelle** |  |
-| **Dépôt public** |  |
+| **Durée réelle** | 2h |
+| **Dépôt public** | https\://github.com/Zava07/m1-pret-materiel |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | 26/12/2026 20:34 |
 
 ---
 
